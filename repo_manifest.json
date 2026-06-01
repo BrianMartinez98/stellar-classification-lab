@@ -1,0 +1,19 @@
+{
+  "project": "stellar-classification-lab",
+  "type": "personal machine learning portfolio project",
+  "theme": "stellar classification and astronomy-inspired tabular data",
+  "language": "Python",
+  "main_tools": [
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "matplotlib",
+    "pytest"
+  ],
+  "tasks": [
+    "classification",
+    "regression",
+    "clustering"
+  ],
+  "status": "portfolio-ready practice project"
+}
